@@ -1,12 +1,5 @@
 # Syllabus for DSCI 100 - Introduction to Data Science
 
-## Time
-
-| Section        | Instructor  |
-|:---------------|:------------|
-| DSCI 100 - 006 | Evelyn Sun |
-| DSCI 100 - 006 | Tiffany Timbers |
-
 ## Course Description
 
 Use of data science tools to summarize, visualize, and analyze data. Sensible workflows and clear interpretations are emphasized. 
