@@ -58,7 +58,7 @@ _Note that your TAs are students too; they may have class right before their off
 
 | Section | Position           | Name        | Email                        |
 |---------|:-------------------|:------------|:-----------------------------|
-| All     | Course Coordinator | Julia Peng  | courses[-at-]stat.ubc.ca     |
+| All     | Course Coordinator | Kaique Barros  | courses[-at-]stat.ubc.ca     |
 | 006     | Instructor         | Evelyn Sun | evelyn.sun[-at-]ubc.ca |
 | 006     | Instructor         | Tiffany Timbers | tiffany.timbers[-at-]stat.ubc.ca |
 | 006     |     TA    | TBD |  |

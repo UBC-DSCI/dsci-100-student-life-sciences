@@ -1,2 +1,7 @@
-**.DS_Store
-**.ipynb_checkpoints
+# DO NOT CHANGE THIS 
+# All files are ignored to prevent students/JupyterLab git
+# extension from accidentally staging things and breaking nbgitpuller
+
+*
+*/
+!.gitignore
